@@ -1,0 +1,41 @@
+{
+  "slots": [
+    "Senin 08.00-10.00",
+    "Senin 10.00-12.00",
+    "Selasa 08.00-10.00",
+    "Selasa 10.00-12.00",
+    "Rabu 08.00-10.00",
+    "Rabu 10.00-12.00",
+    "Kamis 08.00-10.00",
+    "Kamis 10.00-12.00"
+  ],
+  "rooms": [
+    {"name": "Ruang 101", "capacity": 40, "room_type": "teori"},
+    {"name": "Aula", "capacity": 80, "room_type": "teori"},
+    {"name": "Lab A", "capacity": 36, "room_type": "lab"},
+    {"name": "Lab B", "capacity": 30, "room_type": "lab"}
+  ],
+  "courses": [
+    {"name": "Algoritma", "lecturer": "Ari", "student_group": "TI-1A", "students": 38, "required_room_type": "teori"},
+    {"name": "Basis Data", "lecturer": "Budi", "student_group": "TI-1A", "students": 32, "required_room_type": "lab"},
+    {"name": "Matematika Diskrit", "lecturer": "Citra", "student_group": "TI-1A", "students": 38, "required_room_type": "teori"},
+    {"name": "Bahasa Inggris", "lecturer": "Gina", "student_group": "TI-1A", "students": 38, "required_room_type": "teori"},
+    {"name": "Jaringan Komputer", "lecturer": "Dedi", "student_group": "TI-2A", "students": 30, "required_room_type": "lab"},
+    {"name": "Sistem Operasi", "lecturer": "Ari", "student_group": "TI-2A", "students": 34, "required_room_type": "teori"},
+    {"name": "Statistika", "lecturer": "Citra", "student_group": "TI-2A", "students": 34, "required_room_type": "teori"},
+    {"name": "Kewirausahaan", "lecturer": "Fajar", "student_group": "TI-2A", "students": 34, "required_room_type": "teori"},
+    {"name": "Rekayasa Perangkat Lunak", "lecturer": "Eka", "student_group": "TI-3A", "students": 28, "required_room_type": "teori"},
+    {"name": "Kecerdasan Buatan", "lecturer": "Budi", "student_group": "TI-3A", "students": 28, "required_room_type": "lab"},
+    {"name": "Etika Profesi", "lecturer": "Fajar", "student_group": "TI-3A", "students": 28, "required_room_type": "teori"},
+    {"name": "Cloud Computing", "lecturer": "Dedi", "student_group": "TI-3A", "students": 26, "required_room_type": "lab"}
+  ],
+  "lecturer_preferences": [
+    {"lecturer": "Ari", "slot_indices": [0, 1, 2, 3]},
+    {"lecturer": "Budi", "slot_indices": [0, 1, 2, 3]},
+    {"lecturer": "Citra", "slot_indices": [0, 1, 2, 3]},
+    {"lecturer": "Dedi", "slot_indices": [0, 1, 2, 3]},
+    {"lecturer": "Eka", "slot_indices": [0, 1, 2, 3]},
+    {"lecturer": "Fajar", "slot_indices": [0, 1, 2, 3]},
+    {"lecturer": "Gina", "slot_indices": [0, 1, 2, 3]}
+  ]
+}
