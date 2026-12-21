@@ -1,0 +1,61 @@
+﻿F1,F2,mata_kuliah,dosen,kelas,waktu,ruang,mahasiswa,kapasitas
+0,218,Algoritma,Ari,TI-1A,Senin 08.00-10.00,Ruang 101,38,40
+0,218,Statistika,Citra,TI-2A,Senin 08.00-10.00,Aula,34,80
+0,218,Cloud Computing,Dedi,TI-3A,Senin 08.00-10.00,Lab B,26,30
+0,218,Kewirausahaan,Fajar,TI-2A,Senin 10.00-12.00,Ruang 101,34,40
+0,218,Rekayasa Perangkat Lunak,Eka,TI-3A,Senin 10.00-12.00,Aula,28,80
+0,218,Basis Data,Budi,TI-1A,Senin 10.00-12.00,Lab A,32,36
+0,218,Matematika Diskrit,Citra,TI-1A,Selasa 08.00-10.00,Ruang 101,38,40
+0,218,Etika Profesi,Fajar,TI-3A,Selasa 08.00-10.00,Aula,28,80
+0,218,Jaringan Komputer,Dedi,TI-2A,Selasa 08.00-10.00,Lab B,30,30
+0,218,Bahasa Inggris,Gina,TI-1A,Selasa 10.00-12.00,Ruang 101,38,40
+0,218,Sistem Operasi,Ari,TI-2A,Selasa 10.00-12.00,Aula,34,80
+0,218,Kecerdasan Buatan,Budi,TI-3A,Selasa 10.00-12.00,Lab B,28,30
+1,178,Algoritma,Ari,TI-1A,Senin 08.00-10.00,Ruang 101,38,40
+1,178,Cloud Computing,Dedi,TI-3A,Senin 08.00-10.00,Lab B,26,30
+1,178,Kewirausahaan,Fajar,TI-2A,Senin 10.00-12.00,Ruang 101,34,40
+1,178,Rekayasa Perangkat Lunak,Eka,TI-3A,Senin 10.00-12.00,Aula,28,80
+1,178,Basis Data,Budi,TI-1A,Senin 10.00-12.00,Lab A,32,36
+1,178,Matematika Diskrit,Citra,TI-1A,Selasa 08.00-10.00,Ruang 101,38,40
+1,178,Etika Profesi,Fajar,TI-3A,Selasa 08.00-10.00,Aula,28,80
+1,178,Jaringan Komputer,Dedi,TI-2A,Selasa 08.00-10.00,Lab B,30,30
+1,178,Bahasa Inggris,Gina,TI-1A,Selasa 10.00-12.00,Ruang 101,38,40
+1,178,Sistem Operasi,Ari,TI-2A,Selasa 10.00-12.00,Aula,34,80
+1,178,Kecerdasan Buatan,Budi,TI-3A,Selasa 10.00-12.00,Lab B,28,30
+1,178,Statistika,Citra,TI-2A,Kamis 10.00-12.00,Ruang 101,34,40
+2,138,Algoritma,Ari,TI-1A,Senin 08.00-10.00,Ruang 101,38,40
+2,138,Cloud Computing,Dedi,TI-3A,Senin 08.00-10.00,Lab B,26,30
+2,138,Kewirausahaan,Fajar,TI-2A,Senin 10.00-12.00,Ruang 101,34,40
+2,138,Rekayasa Perangkat Lunak,Eka,TI-3A,Senin 10.00-12.00,Aula,28,80
+2,138,Basis Data,Budi,TI-1A,Senin 10.00-12.00,Lab A,32,36
+2,138,Matematika Diskrit,Citra,TI-1A,Selasa 08.00-10.00,Ruang 101,38,40
+2,138,Etika Profesi,Fajar,TI-3A,Selasa 08.00-10.00,Aula,28,80
+2,138,Jaringan Komputer,Dedi,TI-2A,Selasa 08.00-10.00,Lab B,30,30
+2,138,Bahasa Inggris,Gina,TI-1A,Selasa 10.00-12.00,Ruang 101,38,40
+2,138,Kecerdasan Buatan,Budi,TI-3A,Selasa 10.00-12.00,Lab B,28,30
+2,138,Sistem Operasi,Ari,TI-2A,Rabu 10.00-12.00,Ruang 101,34,40
+2,138,Statistika,Citra,TI-2A,Kamis 10.00-12.00,Ruang 101,34,40
+3,98,Rekayasa Perangkat Lunak,Eka,TI-3A,Senin 08.00-10.00,Ruang 101,28,40
+3,98,Algoritma,Ari,TI-1A,Senin 08.00-10.00,Aula,38,80
+3,98,Bahasa Inggris,Gina,TI-1A,Senin 10.00-12.00,Ruang 101,38,40
+3,98,Cloud Computing,Dedi,TI-3A,Senin 10.00-12.00,Lab B,26,30
+3,98,Etika Profesi,Fajar,TI-3A,Selasa 08.00-10.00,Ruang 101,28,40
+3,98,Basis Data,Budi,TI-1A,Selasa 08.00-10.00,Lab A,32,36
+3,98,Jaringan Komputer,Dedi,TI-2A,Selasa 08.00-10.00,Lab B,30,30
+3,98,Matematika Diskrit,Citra,TI-1A,Selasa 10.00-12.00,Ruang 101,38,40
+3,98,Kecerdasan Buatan,Budi,TI-3A,Selasa 10.00-12.00,Lab B,28,30
+3,98,Sistem Operasi,Ari,TI-2A,Rabu 10.00-12.00,Ruang 101,34,40
+3,98,Kewirausahaan,Fajar,TI-2A,Kamis 08.00-10.00,Ruang 101,34,40
+3,98,Statistika,Citra,TI-2A,Kamis 10.00-12.00,Ruang 101,34,40
+4,58,Algoritma,Ari,TI-1A,Senin 08.00-10.00,Ruang 101,38,40
+4,58,Bahasa Inggris,Gina,TI-1A,Senin 10.00-12.00,Ruang 101,38,40
+4,58,Cloud Computing,Dedi,TI-3A,Senin 10.00-12.00,Lab B,26,30
+4,58,Rekayasa Perangkat Lunak,Eka,TI-3A,Selasa 08.00-10.00,Ruang 101,28,40
+4,58,Basis Data,Budi,TI-1A,Selasa 08.00-10.00,Lab A,32,36
+4,58,Jaringan Komputer,Dedi,TI-2A,Selasa 08.00-10.00,Lab B,30,30
+4,58,Sistem Operasi,Ari,TI-2A,Selasa 10.00-12.00,Ruang 101,34,40
+4,58,Kecerdasan Buatan,Budi,TI-3A,Selasa 10.00-12.00,Lab B,28,30
+4,58,Etika Profesi,Fajar,TI-3A,Rabu 08.00-10.00,Ruang 101,28,40
+4,58,Kewirausahaan,Fajar,TI-2A,Rabu 10.00-12.00,Ruang 101,34,40
+4,58,Matematika Diskrit,Citra,TI-1A,Kamis 08.00-10.00,Ruang 101,38,40
+4,58,Statistika,Citra,TI-2A,Kamis 10.00-12.00,Ruang 101,34,40

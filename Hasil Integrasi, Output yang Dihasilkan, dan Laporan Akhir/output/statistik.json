@@ -1,0 +1,24 @@
+{
+  "crossover": {
+    "dipanggil": 2375,
+    "anak_dibuat": 4750,
+    "anak_heuristik": 4750,
+    "anak_baru": 3202,
+    "anak_campuran": 3202,
+    "anak_fallback": 0,
+    "gen_dari_p1": 12388,
+    "gen_dari_p2": 12244,
+    "gen_sama": 31154,
+    "gen_alternatif": 1214,
+    "konflik_pilihan_pertama": 3902,
+    "percobaan_gagal": 0
+  },
+  "mutation": {
+    "mutation": 588,
+    "langsung_valid": 121,
+    "repair_dicoba": 467,
+    "repair_berhasil": 467,
+    "repair_gagal": 0
+  },
+  "offspring": 6000
+}
